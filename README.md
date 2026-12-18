@@ -114,8 +114,7 @@ You can also [open an issue](../../issues) in this repository.
 ## Citation
 If you use these materials, please cite:
 
-Summer Blanco, Nicole Cabrera Salazar, Marcia Puig-Lluch, Claudia J. Garnica Díaz, Mary Williams, Brandi Sigmon, Patricia Baldrich González, Catrina Adams, Ian Gilman, Melissa McDaniels, Stephanie House, Anastazija Dimitrova, Abigayl Novak, Cael Dant, Jessica Szetela, Jordan Argrett, Mary Lai Preuss, Mikhaela Neequaye, Caitlyn Joyce Elliott, Janet K. Mansaray, Jay Goldberg, Julianna J. Harden, Renee Petipas, Chelsea (Theo) Newbold, Silvia Manrique Urpí, María José Román, Andrea N Romero, Nicola Trozzi, Shiqi Zhang, Elizabeth Siaw Hui Ying, Kevin R. Cope, Alicja Barbara Kunkowska, Emeline Pano, Marge Angela Poma Alarcon, Lukas Magee, Jesica Pérez Sancho, Guadalupe Maldonado Andrade, Tessa Durham Brooks. (in preparation). _Social identity matters in mentoring (SIMI Mentoring): A free online training for culturally responsive mentoring in the plant sciences._
-
+Blanco, S., Cabrera Salazar, N., Puig-Lluch, M., Garnica Díaz, C. J., Williams, M., Sigmon, B., Baldrich González, P., Adams, C., Gilman, I., McDaniels, M., House, S., Dimitrova, A., Novak, A., Dant, C., Szetela, J., Argrett, J., Preuss, M. L., Neequaye, M., Elliott, C. J., . . . Durham Brooks, T. (2026). Social identity matters in mentoring. _eLife_, 15, Article e113705. https://doi.org/10.7554/eLife.113705
 
 ## Creative Commons licensing
 This license enables reusers to distribute, remix, adapt, and build upon the material in any medium or format for noncommercial purposes only if attribution is given to the creator. If you remix, adapt, or build upon the material, you must license the modified material under the same or a compatible license. CC BY-NC-SA includes the following elements:
